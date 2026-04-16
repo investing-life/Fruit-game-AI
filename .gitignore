@@ -1,0 +1,43 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables (contains API keys)
+.env
+
+# Models (large files)
+models/
+*.pt
+*.pth
+
+# Data (images, labels, zip files)
+data/
+Fruit-Game-1/
+
+# Training runs (images, weights, logs)
+runs/
+
+# Logs
+logs/
+*.log
+
+# TensorBoard
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

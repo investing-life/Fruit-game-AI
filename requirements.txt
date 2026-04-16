@@ -1,0 +1,27 @@
+# ===== Fruit Blast DRL Agent =====
+# Python 3.10+
+
+# --- Vision ---
+ultralytics>=8.4.37         # YOLO26
+opencv-python>=4.8.0        # 화면 캡처 및 전처리
+
+# --- Reinforcement Learning ---
+torch>=2.0.0                # PyTorch
+stable-baselines3>=2.1.0    # PPO 등 RL 알고리즘
+gymnasium>=0.29.0           # OpenAI Gym 후속
+
+# --- Device Control ---
+adb-shell>=0.4.0            # ADB 파이썬 바인딩 (pure-python-adb 대체)
+# uiautomator2>=3.0.0       # 안드로이드 UI 자동화 (필요시 설치)
+
+# --- Utilities ---
+numpy>=1.24.0
+Pillow>=10.0.0              # 이미지 처리
+matplotlib>=3.7.0           # 시각화
+tensorboard>=2.14.0         # 학습 모니터링
+pyyaml>=6.0                 # 설정 파일
+tqdm>=4.65.0                # 프로그레스 바
+python-dotenv>=1.0.0        # .env 파일 로드
+easyocr>=1.7.0              # 인게임 점수 OCR
+streamlit>=1.32.0           # 웹 대시보드
+roboflow>=1.1.0             # Roboflow 데이터셋 다운로드
